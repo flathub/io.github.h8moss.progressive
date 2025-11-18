@@ -60,8 +60,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/h8moss/progressive.git
-        tag: app-v3.0.0
-        commit: 935c08132852ef12db65cfad8b158b29a8716ce1
+        tag: app-v3.0.2
+        commit: da0f2057829b381b9f4ed5e9a7ef846e22843d91
       # Regenerate w/ python3 flatpak_node_generator/main.py npm ./package-lock.json -o ./generated-sources.json 
       - node-sources.json
       # Regenerate w/ python3 flatpak-cargo-generator.py ./Cargo.lock -o cargo-sources.json   
